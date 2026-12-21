@@ -87,3 +87,12 @@ Reference: close-up of the swing in a warm camel-tan woven fabric (approx. RGB 1
 
 ## Prompt
 > Do not change anything in this image except the fabric colour of the swing cushions and the front bench cushions (marked). Recolour that fabric to the warm camel-tan colour of the reference close-up, keeping the same woven texture, shape, shadows and lighting. All other elements, including brass, walls, floor, ceiling and camera, stay exactly as they are.
+
+---
+
+# Fabric colour fix, update: lighter beige
+
+Latest instruction replaces the camel-tan note above: the marked swing and front bench fabric becomes a **lighter beige** (approx. RGB 205, 185, 155). Same woven texture, shape, stitching, shadows and lighting. Nothing else changes.
+
+## Prompt
+> Do not change anything in this image except the fabric colour of the swing cushions and the front bench cushions (marked). Recolour that fabric to a lighter beige, keeping the same woven texture, shape, stitching, shadows and lighting. Everything else, including brass, wood, walls, floor, ceiling, furniture and camera, stays exactly as it is.
