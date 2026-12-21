@@ -60,7 +60,7 @@ Everything else stays exactly as in the render. No other change.
 
 | # | Marked area | Required result |
 |---|-------------|-----------------|
-| 1 | Pillar panels beside the sconce (dining side) | Slightly more curved (concave), smooth, no grooves. |
+| 1 | Pillar panels beside the sconce (dining side) | Curve slightly OUTWARD (convex, bulging toward the room), smooth, no grooves. Replaces the earlier concave note for these panels. |
 | 2 | Foyer door | Plain flat door. No panel lines or routed design. RGB 215, 210, 205, antique brass handle. |
 | 3 | Shelf above the coffee machine unit | Shelf colour matches the surrounding cabinet/design tone (same greige as the coffee unit and shelving). |
 | 4 | Swing frame, base, bench legs and all antique brass | Antique brass with a slightly shinier polished finish and soft reflections. |
@@ -68,4 +68,4 @@ Everything else stays exactly as in the render. No other change.
 Everything else stays exactly as in the render.
 
 ## Final render prompt
-> Photorealistic interior render of this exact view. Keep the design unchanged. Make the marked pillar panels beside the sconce smooth and slightly more curved (concave), without grooves. Make the foyer door plain and flat with no panel design, RGB 215,210,205, with an antique brass handle. Make the shelf above the coffee machine unit match the colour of the surrounding design. Make all antique brass (swing frame and base, chain, bench legs, dining table and chair legs, door handle, sconce details, pendants) slightly shinier and polished, with soft realistic reflections. Keep all other elements, colours, lighting and the camera unchanged.
+> Photorealistic interior render of this exact view. Keep the design unchanged. Make the marked pillar panels beside the sconce smooth, plain and curved slightly outward (convex, bulging toward the room), without grooves. Make the foyer door plain and flat with no panel design, RGB 215,210,205, with an antique brass handle. Make the shelf above the coffee machine unit match the colour of the surrounding design. Make all antique brass (swing frame and base, chain, bench legs, dining table and chair legs, door handle, sconce details, pendants) slightly shinier and polished, with soft realistic reflections. Keep all other elements, colours, lighting and the camera unchanged.
