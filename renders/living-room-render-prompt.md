@@ -33,3 +33,23 @@ Realistic architectural interior photograph, eye-level, sharp details, natural r
 
 ### Negative prompt
 Redesign, layout change, extra furniture, changed ceiling, convex or flat panels, plastic look, oversaturated colours, cartoon, distorted geometry, text, watermark.
+
+---
+
+# Correction pass (from the marked render)
+
+These override earlier values where they differ.
+
+| # | Marked area | Required result |
+|---|-------------|-----------------|
+| 1 | Ceiling edge, top left | No cove cut / no cove glow. Plain false-ceiling edge, same shape. |
+| 2 | Pillar panel beside dining wall | Plain smooth curved (concave) surface. No grooves/flutes. |
+| 3 | Foyer door | Door colour RGB 215, 210, 205 (replaces 56, 39, 27). Handle: antique brass. |
+| 4 | Left pillar near coffee unit | Plain smooth curved surface. No grooves/flutes. |
+| 5 | Swing side frame and base (wood) | Antique brass instead of wood. |
+| 6 | Bench / sofa legs | Antique brass. |
+
+Everything else stays exactly as in the render. No other change.
+
+## Correction prompt
+> Edit only the marked areas. Remove the cove cut and cove light glow in the marked ceiling edge (plain ceiling). Make the marked pillar panels smooth and plain with their curved shape and no grooves. Paint the foyer door RGB 215,210,205 with an antique brass handle. Change the swing's wooden side frame and base, and the bench legs, to antique brass. Keep every other element, colour, light and the camera unchanged. Remove the orange marking lines.
