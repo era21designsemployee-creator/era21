@@ -1,0 +1,35 @@
+# Living room: final realistic render prompt (design locked)
+
+Input: SketchUp-style view of the living/dining room (foyer door, fluted pillar with wall sconce, brass swing, dining, coffee console).
+
+## Prompt (paste with the view image)
+
+Convert this SketchUp view into a photorealistic interior render. Keep the design 100% unchanged: same camera angle, layout, proportions, furniture, ceiling shape, arch, pillar, swing, shelves and lights. Do not add, remove or redesign anything. Only apply realistic materials and lighting.
+
+### Colours (exact RGB)
+- All walls: RGB 230, 224, 212 (matte paint)
+- Floor: RGB 238, 235, 229 (large-format tiles, soft sheen, subtle reflections)
+- Ceiling: RGB 255, 254, 250 (matte white)
+- Door (foyer, black lever handle): RGB 56, 39, 27 (dark wood)
+- Books on the left shelf above the coffee unit: RGB 204, 193, 177
+
+### Materials
+- Fluted pillar / wall panels (marked areas): **concave (curved inward) fluted profile**, as in the close-up reference, with soft rounded ribs. Not flat, not convex.
+- Concave wall design in the marked area stays exactly as in the reference views.
+- Dining table legs: antique brass. Dining chair legs: antique brass. Antique brass only in the dining area.
+- Swing chains: antique brass links, with the swing frame matching.
+- Mirror panels behind dining (marked in reference): clear glass mirror with a faint bronze tint, real reflections of the room.
+- Sofas, chairs, bench, table, fan, coffee console, cushions, curtains, artwork and the remaining colours: read them from the view and keep the same tones and fabrics (woven beige fabric, tan leather sofa, walnut fan blades, stone-finish cabinet).
+
+### Lighting
+- Warm natural daylight from the window behind the dining, soft and diffused.
+- Warm white (about 2700-3000K) cove, spot and track lighting turned on.
+- Foyer light above the door (marked): switched ON, glowing warm.
+- Wall sconce on the pillar glowing softly; dining pendants and shelf strips lit.
+- Soft realistic shadows, balanced exposure, no blown highlights, no colour cast.
+
+### Output
+Realistic architectural interior photograph, eye-level, sharp details, natural reflections, 4K.
+
+### Negative prompt
+Redesign, layout change, extra furniture, changed ceiling, convex or flat panels, plastic look, oversaturated colours, cartoon, distorted geometry, text, watermark.
