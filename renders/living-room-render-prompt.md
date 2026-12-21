@@ -96,3 +96,15 @@ Latest instruction replaces the camel-tan note above: the marked swing and front
 
 ## Prompt
 > Do not change anything in this image except the fabric colour of the swing cushions and the front bench cushions (marked). Recolour that fabric to a lighter beige, keeping the same woven texture, shape, stitching, shadows and lighting. Everything else, including brass, wood, walls, floor, ceiling, furniture and camera, stays exactly as it is.
+
+---
+
+# Fabric colour: final (supersedes camel-tan and lighter-beige notes)
+
+Reference: plain woven cream-beige fabric swatch, measured average **RGB 224, 208, 184** (light linen beige, fine weave).
+
+- The swing seat/back/arm cushions and the front bench seat and bolster fabric take this colour and weave.
+- Keep each object's shape, stitching, shadows and lighting. Brass, wood, and everything else stay unchanged.
+
+## Prompt
+> Do not change anything in this image except the fabric colour of the swing cushions and the front bench cushions. Recolour that fabric to the light linen beige of the reference swatch (about RGB 224,208,184) with a similar fine woven texture, keeping the same shapes, stitching, shadows and lighting. Everything else, including brass, wood, walls, floor, ceiling, other furniture and camera, stays exactly as it is.
