@@ -75,3 +75,15 @@ Everything else stays exactly as in the render.
 
 ### Latest prompt addition
 > The front bench in the foreground stays exactly as in the image, only its brass legs get slightly shinier.
+
+---
+
+# Fabric colour fix (swing and front bench)
+
+Reference: close-up of the swing in a warm camel-tan woven fabric (approx. RGB 165, 125, 88 in light; deeper in shadow).
+
+- Only the marked swing seat/back cushions and the front bench seat fabric change: they take the camel-tan fabric colour of the reference close-up.
+- Keep the same woven texture, shapes, stitching and lighting. Nothing else changes.
+
+## Prompt
+> Do not change anything in this image except the fabric colour of the swing cushions and the front bench cushions (marked). Recolour that fabric to the warm camel-tan colour of the reference close-up, keeping the same woven texture, shape, shadows and lighting. All other elements, including brass, walls, floor, ceiling and camera, stay exactly as they are.
