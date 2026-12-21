@@ -108,3 +108,13 @@ Reference: plain woven cream-beige fabric swatch, measured average **RGB 224, 20
 
 ## Prompt
 > Do not change anything in this image except the fabric colour of the swing cushions and the front bench cushions. Recolour that fabric to the light linen beige of the reference swatch (about RGB 224,208,184) with a similar fine woven texture, keeping the same shapes, stitching, shadows and lighting. Everything else, including brass, wood, walls, floor, ceiling, other furniture and camera, stays exactly as it is.
+
+---
+
+# Marked-corner fix (latest render)
+
+- Only the marked spot, the lower-left corner of the swing base frame, changes: its material and colour match the front bench legs (light natural wood, same grain and tone).
+- Everything else stays exactly as in the image.
+
+## Prompt
+> Do not change anything in this image except the marked spot at the lower-left corner of the swing base frame. Make that part match the front bench legs (same light wood material, colour and grain). Everything else stays exactly as it is, including the camera, lighting, brass, fabric and all furniture. Remove the orange marking.
