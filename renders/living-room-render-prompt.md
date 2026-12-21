@@ -69,3 +69,9 @@ Everything else stays exactly as in the render.
 
 ## Final render prompt
 > Photorealistic interior render of this exact view. Keep the design unchanged. Make the marked pillar panels beside the sconce smooth, plain and curved slightly outward (convex, bulging toward the room), without grooves. Make the foyer door plain and flat with no panel design, RGB 215,210,205, with an antique brass handle. Make the shelf above the coffee machine unit match the colour of the surrounding design. Make all antique brass (swing frame and base, chain, bench legs, dining table and chair legs, door handle, sconce details, pendants) slightly shinier and polished, with soft realistic reflections. Keep all other elements, colours, lighting and the camera unchanged.
+
+## Latest addition
+- The front bench/table at the bottom of the view stays exactly as it is (shape, fabric, colour, brass legs). Only the brass gets a slightly shinier finish.
+
+### Latest prompt addition
+> The front bench in the foreground stays exactly as in the image, only its brass legs get slightly shinier.
