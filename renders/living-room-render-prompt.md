@@ -118,3 +118,17 @@ Reference: plain woven cream-beige fabric swatch, measured average **RGB 224, 20
 
 ## Prompt
 > Do not change anything in this image except the marked spot at the lower-left corner of the swing base frame. Make that part match the front bench legs (same light wood material, colour and grain). Everything else stays exactly as it is, including the camera, lighting, brass, fabric and all furniture. Remove the orange marking.
+
+---
+
+# Add coffee table to render (latest view)
+
+Reference: SketchUp view with the marked round coffee table.
+
+- Add only the marked coffee table to the render, in the same position as in the SketchUp view: centred in front of the two chairs, on the floor between the chairs and the camera.
+- Table: low round top in dark charcoal-grey stone/matte finish with a thin edge, supported by a light natural wood cross-frame base (matching the wood of the other furniture). Small decor on top as in the view (a small seated figurine and a small dark plant).
+- Same scale, floor contact and soft shadow/reflection as the rest of the scene.
+- Everything else (chairs, swing, sofa, walls, ceiling, lights, brass, fabric, camera) stays exactly as it is.
+
+## Prompt
+> Do not change anything in this render except adding the round coffee table from the SketchUp reference (marked in orange): a low round table with a dark charcoal-grey top and a light natural wood cross-frame base, with a small seated figurine and a small dark plant on top. Place it on the floor centred in front of the two chairs, at realistic scale, with natural contact shadows and soft floor reflections. Everything else stays exactly as it is, including the camera, lighting, materials, brass, fabric and furniture.
