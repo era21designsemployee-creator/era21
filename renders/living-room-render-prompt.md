@@ -164,3 +164,17 @@ Reference: SketchUp view with the marked round coffee table.
 
 ## Prompt
 > Do not change anything in this image except two things. First, replace the black granite top of the coffee counter (marked) with the same grey veined marble as the coffee table top, keeping its shape, thickness, the coffee machine and everything on it. Second, on the dining mirror wall (marked) add thin dark vertical groove lines dividing the mirror into tall panels, with one horizontal joint line near the chair-back height, exactly like the SketchUp close-up, keeping the same bronze-tinted glass and reflections. Everything else, including the camera, lighting, furniture, brass, walls, floor and ceiling, stays unchanged. Remove the orange marks.
+
+---
+
+# Dining chair swap
+
+Reference: SketchUp view of the dining chair (set of 6, marked).
+
+- Replace only the dining chairs (around the dining table) with this chair model: low curved wrap-around back (tub/barrel style, back curves round the sitter at the sides), padded round-edged seat, dark chocolate-brown fabric on seat and back, slim splayed tapered legs in antique brass (as set earlier for dining chair legs).
+- Same count, positions, spacing and facing as the current dining chairs. Scale to match the dining table.
+- The dining table stays exactly as it is.
+- Everything else stays exactly as it is (the two living chairs, coffee table, swing, mirror, lights, walls, floor, camera).
+
+## Prompt
+> Do not change anything in this image except the dining chairs around the dining table. Replace them with the chair shown in the SketchUp reference: a low curved wrap-around back, padded rounded seat, dark chocolate-brown fabric, and slim splayed tapered legs in antique brass. Keep the same number of chairs, positions, spacing and orientation. The dining table stays exactly as it is. Everything else, including the two chairs near the coffee table, the swing, mirror wall, lighting, walls, floor, ceiling and camera, stays unchanged. Remove the orange marks.
