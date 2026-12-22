@@ -279,3 +279,18 @@ Applies to the render with the front bench marked (two armchairs behind it, as i
 
 ## Prompt
 > Do not change anything in this image except three things. (1) Remove the marked front bench completely and place the round coffee table from the SketchUp reference where it stood, centred in front of the two armchairs: a low round table with a RGB 157,148,139 soft grey stone top with fine thin white veining and a thin raised rim, a cross-frame base in slightly shiny antique brass, and a small seated figurine and small dark plant on top, with natural contact shadows and soft floor reflections. (2) On the dining mirror (marked) cut thin fine vertical groove lines dividing it into tall evenly spaced panels, with a short horizontal joint near table height, exactly like the close-up reference, keeping the same bronze tint and reflections. (3) Replace only the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs; keep their number, positions and orientation, and keep the dining table unchanged. Everything else, including the two armchairs, swing, coffee counter, camera, lighting, walls, floor and ceiling, stays unchanged. Remove the orange marks.
+
+---
+
+# Coffee table fix: copy the table from the second reference render
+
+In the latest render the marked coffee table must be replaced with the one from the second reference render (the one marked in orange there):
+
+- Shape: low round table, thick solid stone top with a clean flat edge (no thin brass rim or lip).
+- Base: chunky square-section antique brass legs joined by a cross (X) frame under the top, slightly shiny polished brass. Not thin tubular legs.
+- Top finish: soft grey veined stone, RGB 157, 148, 139 (set earlier), fine white veining.
+- Figurine (seated) and small dark plant stay on top; same position, centred in front of the two armchairs, same size, natural contact shadows and floor reflections.
+- Everything else in the render stays exactly as it is.
+
+## Prompt
+> Do not change anything in this image except the coffee table. Replace it with the coffee table from the second reference render: a low round table with a thick solid stone top and a clean flat edge, RGB 157,148,139 soft grey veined stone, on chunky square-section antique brass legs joined by a cross frame, slightly shiny. Keep the seated figurine and small plant on top, the same position in front of the two armchairs and the same scale, with natural contact shadows and soft floor reflections. Everything else, including the camera, lighting, armchairs, swing, mirror, dining chairs, walls, floor and ceiling, stays exactly as it is.
