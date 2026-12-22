@@ -230,3 +230,29 @@ Supersedes the earlier "armchairs unchanged" lock and the earlier counter/table 
 
 ## Prompt
 > Do not change anything in this image except four things. (1) Redesign the two marked armchairs in front of the coffee table to match the scene 4 reference: rounded-square padded back, soft plush rounded seat cushion with gentle centre tufting, the same warm brown fabric tone as now, and slim light wood legs; keep their positions and orientation. (2) Make the tops of the coffee counter and the coffee table RGB 157,148,139, a soft grey stone with fine thin white veining, as in the scene 4 reference, keeping their shapes and everything on them. (3) On the dining mirror (marked) cut thin fine vertical groove lines dividing it into tall evenly spaced panels, with a short horizontal joint near table height, exactly like the close-up reference, keeping the same bronze tint and reflections. (4) Replace only the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs; keep their number, positions and orientation, and keep the dining table unchanged. Everything else, including the camera, lighting, swing, walls, floor and ceiling, stays unchanged. Remove the orange marks.
+
+---
+
+# FULL RENDER from the SketchUp view (consolidated, latest)
+
+Base image: the SketchUp view of the living-dining room. Design/layout/camera are locked; only materials and lighting are applied. Reference images: mirror close-up, dining chair (SketchUp), scene 4 (coffee counter, coffee table, armchairs).
+
+## Prompt
+> Convert this SketchUp view into a photorealistic interior render. Keep the design, layout, proportions and camera exactly as in the view; add or remove nothing. Only apply realistic materials and lighting.
+>
+> COLOURS: all walls RGB 230,224,212 (matte); floor RGB 238,235,229 (large tiles, soft sheen); ceiling RGB 255,254,250 (matte); foyer door RGB 215,210,205, plain flat, with an antique brass handle; books on the left shelf above the coffee unit RGB 204,193,177 with the shelf in the cabinet's greige tone.
+>
+> STONE: coffee counter top and round coffee table top both RGB 157,148,139, soft grey stone with fine thin white veining, as in the scene 4 reference. Coffee table legs and cross-frame: antique brass.
+>
+> FURNITURE: the two armchairs like the scene 4 reference (rounded-square padded back, soft plush seat with gentle centre tufting, warm brown fabric, slim light wood legs). Dining chairs: the chair from the SketchUp chair reference (curved wrap-around back, padded rounded seat) in woven brown fabric with antique brass legs; dining table legs also antique brass. Swing and its seat cushions: light linen beige fabric (about RGB 224,208,184), swing frame, base and chains in antique brass. Tan leather sofa, ceiling fan (walnut blades), cushions, curtains and artwork: keep their tones from the view.
+>
+> WALL DETAILS: the fluted pillar panels beside the sconce are smooth and plain, curved slightly outward, with no grooves. The pillar by the coffee unit is smooth and plain, curved. No cove cut in the ceiling edge. The dining mirror is bronze-tinted glass with thin fine vertical groove lines dividing it into tall evenly spaced panels and one short horizontal joint near table height, exactly like the close-up reference.
+>
+> BRASS: all antique brass is slightly shiny and polished with soft reflections.
+>
+> LIGHTING: soft warm daylight from the window behind the dining; warm white (2700-3000K) spot, track and shelf lights on; the foyer light above the door on; sconce, pendants and shelf strips softly lit. Realistic soft shadows, balanced exposure, no colour cast.
+>
+> OUTPUT: realistic architectural interior photograph, eye-level, sharp, natural reflections, 4K.
+
+## Negative prompt
+Redesign, layout change, extra furniture, changed ceiling, grooved or flat pillar panels, cove cut, plastic look, oversaturated colours, cartoon, distorted geometry, text, watermark.
