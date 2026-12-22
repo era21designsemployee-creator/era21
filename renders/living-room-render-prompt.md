@@ -265,3 +265,17 @@ Scene 5 is an earlier render of the same room. Use it for the overall look, desi
 
 ## Added line for the full prompt
 > Use the reference render (scene 5) for the overall look, design detailing and lighting mood, while following all corrections in this prompt where they differ from it. The SketchUp view decides the layout.
+
+---
+
+# Render v4: replace front bench with coffee table (latest)
+
+Applies to the render with the front bench marked (two armchairs behind it, as in the SketchUp view).
+
+1. **Remove the marked front bench** (cushion, bolster, wood frame, legs). Place the coffee table where it stood, as in the scene 4 / SketchUp view: low round table centred in front of the two armchairs, with the figurine and the small dark plant on top. Top: RGB 157, 148, 139 soft grey stone, fine thin white veining, thin raised rim. Base: cross-frame legs in antique brass with a slightly shiny finish (set earlier). Natural contact shadows and soft floor reflections.
+2. **Dining mirror (marked):** thin fine vertical groove lines dividing it into tall evenly spaced panels, one short horizontal joint near table height, as in the close-up reference. Same bronze tint and reflections.
+3. **Dining chairs:** the SketchUp chair (curved wrap-around back, padded rounded seat), same woven brown fabric as the current dining chairs, antique brass legs. Same number, positions, orientation. Dining table unchanged.
+4. Everything else stays exactly as it is, including the two armchairs, swing, coffee counter, camera and lighting.
+
+## Prompt
+> Do not change anything in this image except three things. (1) Remove the marked front bench completely and place the round coffee table from the SketchUp reference where it stood, centred in front of the two armchairs: a low round table with a RGB 157,148,139 soft grey stone top with fine thin white veining and a thin raised rim, a cross-frame base in slightly shiny antique brass, and a small seated figurine and small dark plant on top, with natural contact shadows and soft floor reflections. (2) On the dining mirror (marked) cut thin fine vertical groove lines dividing it into tall evenly spaced panels, with a short horizontal joint near table height, exactly like the close-up reference, keeping the same bronze tint and reflections. (3) Replace only the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs; keep their number, positions and orientation, and keep the dining table unchanged. Everything else, including the two armchairs, swing, coffee counter, camera, lighting, walls, floor and ceiling, stays unchanged. Remove the orange marks.
