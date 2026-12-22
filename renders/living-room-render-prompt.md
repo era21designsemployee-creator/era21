@@ -143,3 +143,13 @@ Reference: SketchUp view with the marked round coffee table.
 
 ## Prompt
 > Do not change anything in this image except the coffee table. Make its round top the same marble as the dining table top (same colour, veining and finish), and make its legs and cross-frame base antique brass with a slightly shiny polished finish, matching the other brass in the room. Keep the table's shape, size, position, the figurine and the plant exactly as they are. Everything else, including the camera, lighting, chairs, swing, walls, floor and ceiling, stays unchanged. Remove the orange marks.
+
+---
+
+# Swing chain finish fix
+
+- Marked upper part of the swing chains: antique brass, same colour and slightly shiny polished finish as the coffee table legs. Chain link shape, length and position unchanged (the whole chain should read as one consistent brass).
+- Everything else stays exactly as it is.
+
+## Prompt
+> Do not change anything in this image except the swing chains (marked at the top). Make the chain links antique brass with the same colour and slightly shiny polished finish as the coffee table legs, keeping the same link shape, length, position and shadows. Everything else, including the camera, lighting, furniture, walls, floor and ceiling, stays unchanged. Remove the orange marks.
