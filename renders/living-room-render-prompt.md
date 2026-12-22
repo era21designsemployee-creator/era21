@@ -132,3 +132,14 @@ Reference: SketchUp view with the marked round coffee table.
 
 ## Prompt
 > Do not change anything in this render except adding the round coffee table from the SketchUp reference (marked in orange): a low round table with a dark charcoal-grey top and a light natural wood cross-frame base, with a small seated figurine and a small dark plant on top. Place it on the floor centred in front of the two chairs, at realistic scale, with natural contact shadows and soft floor reflections. Everything else stays exactly as it is, including the camera, lighting, materials, brass, fabric and furniture.
+
+---
+
+# Coffee table finish fix
+
+- Coffee table top (marked): same marble sheet as the dining table top (same stone colour, veining and soft polish). Keep the round shape and thin edge.
+- Coffee table legs / cross-frame base (marked): antique brass, with the same slightly shiny polished finish as the other brass in the room.
+- Figurine and plant on top stay as they are. Everything else stays exactly as it is.
+
+## Prompt
+> Do not change anything in this image except the coffee table. Make its round top the same marble as the dining table top (same colour, veining and finish), and make its legs and cross-frame base antique brass with a slightly shiny polished finish, matching the other brass in the room. Keep the table's shape, size, position, the figurine and the plant exactly as they are. Everything else, including the camera, lighting, chairs, swing, walls, floor and ceiling, stays unchanged. Remove the orange marks.
