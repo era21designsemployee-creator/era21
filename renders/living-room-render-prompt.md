@@ -178,3 +178,15 @@ Reference: SketchUp view of the dining chair (set of 6, marked).
 
 ## Prompt
 > Do not change anything in this image except the dining chairs around the dining table. Replace them with the chair shown in the SketchUp reference: a low curved wrap-around back, padded rounded seat, dark chocolate-brown fabric, and slim splayed tapered legs in antique brass. Keep the same number of chairs, positions, spacing and orientation. The dining table stays exactly as it is. Everything else, including the two chairs near the coffee table, the swing, mirror wall, lighting, walls, floor, ceiling and camera, stays unchanged. Remove the orange marks.
+
+---
+
+# Update: counter top, mirror grooves, dining chair (supersedes earlier notes on these)
+
+1. **Coffee counter top (marked):** colour RGB 157, 148, 139 (soft stone grey-taupe, matte-polished). Replaces the marble idea for the counter. Shape, thickness, machine and items on top stay.
+2. **Dining mirror (marked):** copy the groove layout from the close-up reference (image 2): the bronze-tinted mirror is split into tall vertical panels by thin, fine bright-edged groove/joint lines (clean bevel look, about 6 panels across, evenly spaced, full height, with a short horizontal joint near the table height). They are cut lines in the mirror, not dark frames. Same tint and reflections.
+3. **Dining chairs:** use the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), upholstered in the same woven brown fabric as the current dining chairs (match its colour and texture), legs antique brass with a slight polish. Same count, positions, orientation. Dining table unchanged.
+4. Everything else stays exactly as it is.
+
+## Prompt
+> Do not change anything in this image except three things. (1) Make the top of the coffee counter (marked) RGB 157,148,139, a soft grey-taupe stone, keeping its shape and everything on it. (2) On the dining mirror (marked) cut thin fine vertical groove lines dividing the mirror into tall evenly spaced panels, with a short horizontal joint near table height, exactly like the close-up reference image, keeping the same bronze tint and reflections. (3) Replace the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs. Keep the same number, positions and orientation of chairs, and keep the dining table unchanged. Everything else, including the camera, lighting, other furniture, swing, walls, floor and ceiling, stays unchanged. Remove the orange marks.
