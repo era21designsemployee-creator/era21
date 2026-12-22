@@ -153,3 +153,14 @@ Reference: SketchUp view with the marked round coffee table.
 
 ## Prompt
 > Do not change anything in this image except the swing chains (marked at the top). Make the chain links antique brass with the same colour and slightly shiny polished finish as the coffee table legs, keeping the same link shape, length, position and shadows. Everything else, including the camera, lighting, furniture, walls, floor and ceiling, stays unchanged. Remove the orange marks.
+
+---
+
+# Coffee counter top and mirror grooves
+
+1. **Coffee counter top (marked):** the black granite is removed. Use the same grey veined marble as the coffee table top (same colour, veining, soft polish). Counter shape, edge thickness, cabinet body, coffee machine and items on top stay the same.
+2. **Dining mirror wall (marked):** show the vertical grooves/joints from the SketchUp close-up: the mirror is divided into tall vertical panels by thin dark joint lines (fine grooves), with one horizontal joint line near the dining chair-back height. Same bronze-tinted glass, same reflections. Panel positions follow the SketchUp view.
+3. Everything else stays exactly as it is.
+
+## Prompt
+> Do not change anything in this image except two things. First, replace the black granite top of the coffee counter (marked) with the same grey veined marble as the coffee table top, keeping its shape, thickness, the coffee machine and everything on it. Second, on the dining mirror wall (marked) add thin dark vertical groove lines dividing the mirror into tall panels, with one horizontal joint line near the chair-back height, exactly like the SketchUp close-up, keeping the same bronze-tinted glass and reflections. Everything else, including the camera, lighting, furniture, brass, walls, floor and ceiling, stays unchanged. Remove the orange marks.
