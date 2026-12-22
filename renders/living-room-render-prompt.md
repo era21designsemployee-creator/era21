@@ -190,3 +190,13 @@ Reference: SketchUp view of the dining chair (set of 6, marked).
 
 ## Prompt
 > Do not change anything in this image except three things. (1) Make the top of the coffee counter (marked) RGB 157,148,139, a soft grey-taupe stone, keeping its shape and everything on it. (2) On the dining mirror (marked) cut thin fine vertical groove lines dividing the mirror into tall evenly spaced panels, with a short horizontal joint near table height, exactly like the close-up reference image, keeping the same bronze tint and reflections. (3) Replace the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs. Keep the same number, positions and orientation of chairs, and keep the dining table unchanged. Everything else, including the camera, lighting, other furniture, swing, walls, floor and ceiling, stays unchanged. Remove the orange marks.
+
+---
+
+# Lock: armchairs unchanged
+
+- The two armchairs in front of the coffee table (living area) stay exactly as they are: same shape, fabric, legs and position. Only the dining table chairs change.
+- Counter top (RGB 157, 148, 139), dining mirror grooves and dining chair swap are as in the previous section.
+
+## Final combined prompt
+> Do not change anything in this image except three things. (1) Make the top of the coffee counter (marked) RGB 157,148,139, a soft grey-taupe stone, keeping its shape and everything on it. (2) On the dining mirror (marked) cut thin fine vertical groove lines dividing the mirror into tall evenly spaced panels, with a short horizontal joint near table height, exactly like the close-up reference, keeping the same bronze tint and reflections. (3) Replace only the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs; keep their number, positions and orientation, and keep the dining table unchanged. The two armchairs near the coffee table must stay exactly as they are. Everything else, including the camera, lighting, swing, walls, floor and ceiling, stays unchanged. Remove the orange marks.
