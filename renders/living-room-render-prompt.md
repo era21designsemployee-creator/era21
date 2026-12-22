@@ -294,3 +294,16 @@ In the latest render the marked coffee table must be replaced with the one from 
 
 ## Prompt
 > Do not change anything in this image except the coffee table. Replace it with the coffee table from the second reference render: a low round table with a thick solid stone top and a clean flat edge, RGB 157,148,139 soft grey veined stone, on chunky square-section antique brass legs joined by a cross frame, slightly shiny. Keep the seated figurine and small plant on top, the same position in front of the two armchairs and the same scale, with natural contact shadows and soft floor reflections. Everything else, including the camera, lighting, armchairs, swing, mirror, dining chairs, walls, floor and ceiling, stays exactly as it is.
+
+---
+
+# Render v5: dining chairs + coffee counter top only
+
+Latest render (coffee table with wood legs, two armchairs, grooved mirror already in place). Only two things change.
+
+1. **Dining chairs:** replace with the SketchUp chair (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, antique brass legs. Same number, positions, orientation. Dining table unchanged.
+2. **Coffee counter top:** the black stone top becomes RGB 157, 148, 139 soft grey stone with fine thin white veining. Counter shape, thickness, coffee machine and items stay.
+3. Nothing else changes: coffee table, armchairs, swing, mirror, lighting, camera, walls, floor, ceiling.
+
+## Prompt
+> Do not change anything in this image except two things. (1) Replace only the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs; keep their number, positions and orientation, and keep the dining table unchanged. (2) Make the top of the coffee counter RGB 157,148,139, a soft grey stone with fine thin white veining, keeping its shape, thickness and everything on it. Everything else, including the coffee table, armchairs, swing, mirror, camera, lighting, walls, floor and ceiling, stays exactly as it is.
