@@ -200,3 +200,18 @@ Reference: SketchUp view of the dining chair (set of 6, marked).
 
 ## Final combined prompt
 > Do not change anything in this image except three things. (1) Make the top of the coffee counter (marked) RGB 157,148,139, a soft grey-taupe stone, keeping its shape and everything on it. (2) On the dining mirror (marked) cut thin fine vertical groove lines dividing the mirror into tall evenly spaced panels, with a short horizontal joint near table height, exactly like the close-up reference, keeping the same bronze tint and reflections. (3) Replace only the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs; keep their number, positions and orientation, and keep the dining table unchanged. The two armchairs near the coffee table must stay exactly as they are. Everything else, including the camera, lighting, swing, walls, floor and ceiling, stays unchanged. Remove the orange marks.
+
+---
+
+# Render v2: remove front bench + counter top, mirror grooves, dining chairs
+
+Applies to the latest render (front bench in the foreground, two armchairs behind it).
+
+1. **Remove the marked front bench** (seat cushion, bolster and its wood frame/legs). Fill the space with the same floor tiles, natural contact shadows and soft reflections. The two armchairs and the pine cones behind it stay as they are, fully visible.
+2. **Coffee counter top:** RGB 157, 148, 139 soft grey-taupe stone (replaces the black granite). Shape, thickness, coffee machine and items stay.
+3. **Dining mirror (marked):** thin fine vertical groove/joint lines dividing the bronze mirror into tall evenly spaced panels with a short horizontal joint near table height, as in the close-up reference. Same tint and reflections.
+4. **Dining chairs:** replace with the SketchUp chair (curved wrap-around back, padded rounded seat), same woven brown fabric as the current dining chairs, antique brass legs. Same number, positions and orientation; dining table unchanged.
+5. Everything else stays exactly as it is, including the swing and the two armchairs.
+
+## Prompt
+> Do not change anything in this image except four things. (1) Remove the marked front bench completely (cushion, bolster, frame and legs) and show clean floor tiles with natural shadows where it stood; keep the two armchairs and pine cones behind it unchanged. (2) Make the top of the coffee counter RGB 157,148,139, a soft grey-taupe stone, keeping its shape and everything on it. (3) On the dining mirror cut thin fine vertical groove lines dividing it into tall evenly spaced panels, with a short horizontal joint near table height, exactly like the close-up reference, keeping the same bronze tint and reflections. (4) Replace only the dining table chairs with the chair from the SketchUp reference (curved wrap-around back, padded rounded seat), in the same woven brown fabric as the current dining chairs, with antique brass legs; keep their number, positions and orientation, and keep the dining table unchanged. Everything else, including the camera, lighting, swing, walls, floor and ceiling, stays unchanged. Remove the orange marks.
