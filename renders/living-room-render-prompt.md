@@ -256,3 +256,12 @@ Base image: the SketchUp view of the living-dining room. Design/layout/camera ar
 
 ## Negative prompt
 Redesign, layout change, extra furniture, changed ceiling, grooved or flat pillar panels, cove cut, plastic look, oversaturated colours, cartoon, distorted geometry, text, watermark.
+
+---
+
+# Addendum: scene 5 as look and lighting reference
+
+Scene 5 is an earlier render of the same room. Use it for the overall look, design detailing and lighting mood (warm soft daylight from the window, warm spot/track/shelf lights, glowing sconce, lit foyer lights, polished antique brass highlights, soft floor reflections, fluted glass cabinet on the upper left). All material and design corrections listed above still win over what scene 5 shows (for example: plain pillar panels, door RGB 215,210,205, stone tops RGB 157,148,139, new dining chairs, grooved mirror, light linen beige swing fabric, brass swing frame and chains). The SketchUp view decides the layout: it has the coffee table and two armchairs and no front bench.
+
+## Added line for the full prompt
+> Use the reference render (scene 5) for the overall look, design detailing and lighting mood, while following all corrections in this prompt where they differ from it. The SketchUp view decides the layout.
